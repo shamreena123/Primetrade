@@ -1,0 +1,314 @@
+2025-09-25 15:46:03,623 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 15:47:31,656 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 15:47:31,999 [INFO] BasicBot: Placing order: {"symbol": "BTCUSDT", "side": "BUY", "type": "MARKET", "quantity": 0.001}
+2025-09-25 15:47:32,338 [ERROR] BasicBot: BinanceAPIException: code=-1021 msg=Timestamp for this request is outside of the recvWindow.
+2025-09-25 15:47:32,339 [ERROR] root: Order failed
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 237, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<5 lines>...
+        position_side=args.position_side
+    )
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 188, in place_order
+    resp = self.client.futures_create_order(**params)
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 7659, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 126, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 89, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 98, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request is outside of the recvWindow.
+2025-09-25 15:49:26,513 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 15:49:26,844 [INFO] BasicBot: Placing order: {"symbol": "BTCUSDT", "side": "BUY", "type": "MARKET", "quantity": 0.001}
+2025-09-25 15:49:27,186 [ERROR] BasicBot: BinanceAPIException: code=-1021 msg=Timestamp for this request is outside of the recvWindow.
+2025-09-25 15:49:27,187 [ERROR] root: Order failed
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 237, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<5 lines>...
+        position_side=args.position_side
+    )
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 188, in place_order
+    resp = self.client.futures_create_order(**params)
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 7659, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 126, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 89, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 98, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request is outside of the recvWindow.
+2025-09-25 15:51:29,574 [INFO] BasicBot: Time synchronized with Binance server.
+2025-09-25 15:51:30,052 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 15:51:30,053 [ERROR] BasicBot: Validation error: 'BasicBot' object has no attribute '_validate_basic'
+2025-09-25 15:51:30,053 [ERROR] root: Order failed
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 135, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<5 lines>...
+        position_side=args.position_side
+    )
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 72, in place_order
+    qty = self._validate_basic(symbol, side, order_type_up, quantity, price, stop_price)
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'BasicBot' object has no attribute '_validate_basic'
+2025-09-25 15:51:42,436 [INFO] BasicBot: Time synchronized with Binance server.
+2025-09-25 15:51:42,916 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 15:51:42,917 [ERROR] BasicBot: Validation error: 'BasicBot' object has no attribute '_validate_basic'
+2025-09-25 15:51:42,917 [ERROR] root: Order failed
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 135, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<5 lines>...
+        position_side=args.position_side
+    )
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 72, in place_order
+    qty = self._validate_basic(symbol, side, order_type_up, quantity, price, stop_price)
+          ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'BasicBot' object has no attribute '_validate_basic'
+2025-09-25 15:53:20,536 [INFO] BasicBot: Time synchronized with Binance server.
+2025-09-25 15:53:21,005 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 15:53:21,006 [ERROR] root: Order failed
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 156, in main
+    resp = bot.place_order(
+           ^^^^^^^^^^^^^^^
+AttributeError: 'BasicBot' object has no attribute 'place_order'
+2025-09-25 15:54:32,357 [INFO] BasicBot: Time synchronized with Binance server.
+2025-09-25 15:54:32,832 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 15:54:32,832 [ERROR] root: Order failed
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 126, in main
+    executed_qty = resp.get("executedQty", "0")
+                   ^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'
+2025-09-25 16:00:18,612 [INFO] BasicBot: Time synchronized with Binance server.
+2025-09-25 16:00:19,068 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 16:03:05,292 [INFO] BasicBot: Time synchronized with Binance server.
+2025-09-25 16:03:05,798 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 16:03:06,158 [INFO] BasicBot: Placing order: {"symbol": "BTCUSDT", "side": "BUY", "type": "MARKET", "quantity": 0.001}
+2025-09-25 16:03:06,509 [ERROR] BasicBot: BinanceAPIException: code=-1021 msg=Timestamp for this request is outside of the recvWindow.
+2025-09-25 16:03:06,510 [ERROR] root: Order failed
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 196, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<5 lines>...
+        position_side=args.position_side
+    )
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 155, in place_order
+    resp = self.client.futures_create_order(**params, recvWindow=10000)
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 7659, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 126, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 89, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 98, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request is outside of the recvWindow.
+2025-09-25 16:05:32,461 [INFO] BasicBot: Time synchronized with Binance server.
+2025-09-25 16:05:32,934 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 16:05:33,264 [INFO] BasicBot: Time re-synchronized with Binance server before placing order.
+2025-09-25 16:05:33,399 [INFO] BasicBot: Placing order: {"symbol": "BTCUSDT", "side": "BUY", "type": "MARKET", "quantity": 0.001}
+2025-09-25 16:05:33,538 [ERROR] BasicBot: BinanceAPIException: code=-1021 msg=Timestamp for this request is outside of the recvWindow.
+2025-09-25 16:05:33,540 [ERROR] root: Order failed
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 206, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<5 lines>...
+        position_side=args.position_side
+    )
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 165, in place_order
+    resp = self.client.futures_create_order(**params, recvWindow=20000)  # 20s window
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 7659, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 126, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 89, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 98, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request is outside of the recvWindow.
+2025-09-25 16:27:27,488 [INFO] BasicBot: Time synchronized with Binance server.
+2025-09-25 16:27:27,652 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 16:27:27,991 [INFO] BasicBot: Time re-synchronized with Binance server before placing order.
+2025-09-25 16:27:28,338 [INFO] BasicBot: Placing order: {"symbol": "BTCUSDT", "side": "BUY", "type": "MARKET", "quantity": 0.001}
+2025-09-25 16:27:28,477 [ERROR] BasicBot: BinanceAPIException: code=-1021 msg=Timestamp for this request is outside of the recvWindow.
+2025-09-25 16:27:28,479 [ERROR] root: Order failed
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 206, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<5 lines>...
+        position_side=args.position_side
+    )
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 165, in place_order
+    resp = self.client.futures_create_order(**params, recvWindow=20000)  # 20s window
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 7659, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 126, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 89, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\venv\Lib\site-packages\binance\client.py", line 98, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-1021): Timestamp for this request is outside of the recvWindow.
+2025-09-25 16:37:14,234 [INFO] BasicBot: Time synchronized with Binance server.
+2025-09-25 16:37:14,788 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 16:37:15,606 [INFO] BasicBot: Time synchronized with server (attempt 1/3)
+2025-09-25 16:37:15,949 [WARNING] BasicBot: Timestamp error, retrying (1/3)...
+2025-09-25 16:37:17,135 [INFO] BasicBot: Time synchronized with server (attempt 2/3)
+2025-09-25 16:37:17,478 [WARNING] BasicBot: Timestamp error, retrying (2/3)...
+2025-09-25 16:37:18,463 [INFO] BasicBot: Time synchronized with server (attempt 3/3)
+2025-09-25 16:37:18,807 [WARNING] BasicBot: Timestamp error, retrying (3/3)...
+2025-09-25 16:37:19,309 [ERROR] root: Order failed
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 217, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<5 lines>...
+        position_side=args.position_side
+    )
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 187, in place_order
+    raise RuntimeError(f"Failed to place order after {max_retries} attempts due to repeated timestamp errors")
+RuntimeError: Failed to place order after 3 attempts due to repeated timestamp errors
+2025-09-25 16:45:45,667 [INFO] BasicBot: Time synchronized with Binance server.
+2025-09-25 16:45:46,558 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 16:45:47,416 [INFO] BasicBot: Validation time sync: server=1758798981027, local=1758798947415, offset=33612
+2025-09-25 16:45:48,356 [INFO] BasicBot: Order time sync (attempt 1/3): server=1758798981970, local=1758798948356, offset=33614
+2025-09-25 16:45:48,794 [WARNING] BasicBot: Timestamp error, retrying (1/3)...
+2025-09-25 16:45:49,954 [INFO] BasicBot: Order time sync (attempt 2/3): server=1758798983569, local=1758798949954, offset=33615
+2025-09-25 16:45:50,389 [WARNING] BasicBot: Timestamp error, retrying (2/3)...
+2025-09-25 16:45:51,161 [INFO] BasicBot: Order time sync (attempt 3/3): server=1758798984772, local=1758798951161, offset=33611
+2025-09-25 16:45:51,395 [WARNING] BasicBot: Timestamp error, retrying (3/3)...
+2025-09-25 16:45:51,897 [ERROR] root: Order failed
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 230, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<5 lines>...
+        position_side=args.position_side
+    )
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 200, in place_order
+    raise RuntimeError(f"Failed to place order after {max_retries} attempts due to repeated timestamp errors")
+RuntimeError: Failed to place order after 3 attempts due to repeated timestamp errors
+2025-09-25 16:48:25,590 [INFO] BasicBot: Time synchronized with Binance server.
+2025-09-25 16:48:26,062 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 16:48:26,772 [INFO] BasicBot: Validation time sync: server=1758799140377, local=1758799106772, offset=33605
+2025-09-25 16:48:27,704 [INFO] BasicBot: Order time sync (attempt 1/3): server=1758799141311, local=1758799107704, offset=33607
+2025-09-25 16:48:27,946 [WARNING] BasicBot: Timestamp error, retrying (1/3)...
+2025-09-25 16:48:28,924 [INFO] BasicBot: Order time sync (attempt 2/3): server=1758799142530, local=1758799108924, offset=33606
+2025-09-25 16:48:29,166 [WARNING] BasicBot: Timestamp error, retrying (2/3)...
+2025-09-25 16:48:30,147 [INFO] BasicBot: Order time sync (attempt 3/3): server=1758799143752, local=1758799110146, offset=33606
+2025-09-25 16:48:30,590 [WARNING] BasicBot: Timestamp error, retrying (3/3)...
+2025-09-25 16:48:31,091 [ERROR] root: Order failed
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 230, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<5 lines>...
+        position_side=args.position_side
+    )
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 200, in place_order
+    raise RuntimeError(f"Failed to place order after {max_retries} attempts due to repeated timestamp errors")
+RuntimeError: Failed to place order after 3 attempts due to repeated timestamp errors
+2025-09-25 16:50:24,536 [INFO] BasicBot: Time synchronized with Binance server.
+2025-09-25 16:50:25,008 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 16:50:25,282 [INFO] BasicBot: Validation time sync: server=1758799258891, local=1758799225282, offset=33609
+2025-09-25 16:50:25,986 [INFO] BasicBot: Order time sync (attempt 1/3): server=1758799259598, local=1758799225986, offset=33612
+2025-09-25 16:50:26,533 [WARNING] BasicBot: Timestamp error, retrying (1/3)...
+2025-09-25 16:50:27,705 [INFO] BasicBot: Order time sync (attempt 2/3): server=1758799261315, local=1758799227705, offset=33610
+2025-09-25 16:50:28,144 [WARNING] BasicBot: Timestamp error, retrying (2/3)...
+2025-09-25 16:50:29,132 [INFO] BasicBot: Order time sync (attempt 3/3): server=1758799262742, local=1758799229132, offset=33610
+2025-09-25 16:50:29,373 [WARNING] BasicBot: Timestamp error, retrying (3/3)...
+2025-09-25 16:50:29,875 [ERROR] root: Order failed
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 230, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<5 lines>...
+        position_side=args.position_side
+    )
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 200, in place_order
+    raise RuntimeError(f"Failed to place order after {max_retries} attempts due to repeated timestamp errors")
+RuntimeError: Failed to place order after 3 attempts due to repeated timestamp errors
+2025-09-25 16:50:38,767 [INFO] BasicBot: Time synchronized with Binance server.
+2025-09-25 16:50:39,226 [INFO] BasicBot: Fetched futures exchange info (cached).
+2025-09-25 16:50:39,891 [INFO] BasicBot: Validation time sync: server=1758799273507, local=1758799239891, offset=33616
+2025-09-25 16:50:40,890 [INFO] BasicBot: Order time sync (attempt 1/3): server=1758799274501, local=1758799240890, offset=33611
+2025-09-25 16:50:41,126 [WARNING] BasicBot: Timestamp error, retrying (1/3)...
+2025-09-25 16:50:42,089 [INFO] BasicBot: Order time sync (attempt 2/3): server=1758799275703, local=1758799242089, offset=33614
+2025-09-25 16:50:42,326 [WARNING] BasicBot: Timestamp error, retrying (2/3)...
+2025-09-25 16:50:43,098 [INFO] BasicBot: Order time sync (attempt 3/3): server=1758799276713, local=1758799243098, offset=33615
+2025-09-25 16:50:43,534 [WARNING] BasicBot: Timestamp error, retrying (3/3)...
+2025-09-25 16:50:44,035 [ERROR] root: Order failed
+Traceback (most recent call last):
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 230, in main
+    resp = bot.place_order(
+        symbol=args.symbol,
+    ...<5 lines>...
+        position_side=args.position_side
+    )
+  File "C:\Users\HP\OneDrive\Desktop\tradingbot\bot.py", line 200, in place_order
+    raise RuntimeError(f"Failed to place order after {max_retries} attempts due to repeated timestamp errors")
+RuntimeError: Failed to place order after 3 attempts due to repeated timestamp errors
+2025-09-25 16:54:21,924 [INFO] BasicBot: Using Binance Futures Testnet
+2025-09-25 16:54:22,055 [INFO] BasicBot: Time synchronized. Server: 1758799495668, Local: 1758799462055, Offset: 33613 ms
+2025-09-25 16:54:22,821 [INFO] BasicBot: Fetched futures exchange info.
+2025-09-25 16:54:22,822 [INFO] BasicBot: Forcing time synchronization...
+2025-09-25 16:54:22,952 [INFO] BasicBot: Time synchronized. Server: 1758799496563, Local: 1758799462952, Offset: 33611 ms
+2025-09-25 16:54:22,952 [INFO] BasicBot: Large time offset detected. Waiting 33.6 seconds...
+2025-09-25 16:54:56,900 [INFO] BasicBot: Time synchronized. Server: 1758799530510, Local: 1758799496900, Offset: 33610 ms
+2025-09-25 16:54:56,901 [INFO] BasicBot: Placing order (attempt 1/5): BTCUSDT BUY MARKET 0.001000
+2025-09-25 16:54:57,038 [INFO] BasicBot: Order placed successfully: {'orderId': 5679359141, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJc9afe92d986e9980d76ca9', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.001', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1758799530649}
+2025-09-25 16:56:10,269 [INFO] BasicBot: Using Binance Futures Testnet
+2025-09-25 16:56:10,401 [INFO] BasicBot: Time synchronized. Server: 1758799604012, Local: 1758799570401, Offset: 33611 ms
+2025-09-25 16:56:11,084 [INFO] BasicBot: Fetched futures exchange info.
+2025-09-25 16:56:11,085 [INFO] BasicBot: Forcing time synchronization...
+2025-09-25 16:56:11,216 [INFO] BasicBot: Time synchronized. Server: 1758799604826, Local: 1758799571216, Offset: 33610 ms
+2025-09-25 16:56:11,216 [INFO] BasicBot: Large time offset detected. Waiting 33.6 seconds...
+2025-09-25 16:56:44,957 [INFO] BasicBot: Time synchronized. Server: 1758799638567, Local: 1758799604957, Offset: 33610 ms
+2025-09-25 16:56:44,958 [INFO] BasicBot: Placing order (attempt 1/5): BTCUSDT SELL LIMIT 0.001000
+2025-09-25 16:56:45,092 [ERROR] BasicBot: BinanceAPIException: code=-4024 msg=Limit price can't be lower than 105918.64.
+2025-09-25 16:57:08,273 [INFO] BasicBot: Using Binance Futures Testnet
+2025-09-25 16:57:08,404 [INFO] BasicBot: Time synchronized. Server: 1758799662014, Local: 1758799628404, Offset: 33610 ms
+2025-09-25 16:57:08,859 [INFO] BasicBot: Fetched futures exchange info.
+2025-09-25 16:57:08,860 [INFO] BasicBot: Forcing time synchronization...
+2025-09-25 16:57:08,992 [INFO] BasicBot: Time synchronized. Server: 1758799662603, Local: 1758799628992, Offset: 33611 ms
+2025-09-25 16:57:08,993 [INFO] BasicBot: Large time offset detected. Waiting 33.6 seconds...
+2025-09-25 16:57:42,736 [INFO] BasicBot: Time synchronized. Server: 1758799696346, Local: 1758799662736, Offset: 33610 ms
+2025-09-25 16:57:42,737 [INFO] BasicBot: Placing order (attempt 1/5): BTCUSDT SELL LIMIT 0.001000
+2025-09-25 16:57:42,874 [INFO] BasicBot: Order placed successfully: {'orderId': 5679361634, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ2c2ec11f82464d25c633d8', 'price': '105919.00', 'avgPrice': '0.00', 'origQty': '0.001', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1758799696481}
+2025-09-25 17:14:57,728 [INFO] BasicBot: Using Binance Futures Testnet
+2025-09-25 17:14:57,861 [INFO] BasicBot: Time synchronized. Server: 1758800731465, Local: 1758800697861, Offset: 33604 ms
+2025-09-25 17:14:59,253 [INFO] BasicBot: Fetched futures exchange info.
+2025-09-25 17:14:59,257 [INFO] BasicBot: Forcing time synchronization...
+2025-09-25 17:14:59,387 [INFO] BasicBot: Time synchronized. Server: 1758800732990, Local: 1758800699387, Offset: 33603 ms
+2025-09-25 17:14:59,387 [INFO] BasicBot: Large time offset detected. Waiting 33.6 seconds...
+2025-09-25 17:15:33,331 [INFO] BasicBot: Time synchronized. Server: 1758800766932, Local: 1758800733331, Offset: 33601 ms
+2025-09-25 17:15:33,332 [INFO] BasicBot: Placing order (attempt 1/5): BTCUSDT BUY MARKET 0.001000
+2025-09-25 17:15:33,478 [INFO] BasicBot: Order placed successfully: {'orderId': 5679377099, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ526a0aae4cd1e56d7265a1', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.001', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1758800767079}
